@@ -4,7 +4,7 @@ public class DataTypeDemo {
         double height = 1.66;
         String name = "阳阳";
         boolean isPrepare = false;
-        char character = '好';
+        char character = '行';
         System.out.println(age);
         System.out.println(height);
         System.out.println(name);
